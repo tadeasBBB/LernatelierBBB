@@ -207,6 +207,8 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
+ich konnte alles machen und habe auch das Spiel fertig gemacht.
+
 ### Planung ..
 <!--
 Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
@@ -218,9 +220,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [x] (wird zuhause gemacht)
-- [x] 
-- [x] 
+- [x] Die Map bei dem Spiel fertig machen(wird zuhause gemacht)
+- [x] Github-repo für das Spiel machen
+- [x] Bugs mit den Autos fixen
 
 #### Tagesreflexion
 <!--
