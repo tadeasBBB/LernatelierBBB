@@ -243,9 +243,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [x] (wird zuhause gemacht)
-- [x] 
-- [x] 
+- [x] neues Bussines in Sunvale(wird zuhause gemacht)
+- [x] An Sunvale weiter arbeiten
+- [x] Python weiter lernen
 
 #### Tagesreflexion
 <!--
